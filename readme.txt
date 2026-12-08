@@ -5,7 +5,7 @@ v.1.x - Canvas
 
 v.2.x - OpenGL support
 
-from YAMGEClib (Jitpack)
+from YAGEClib (Jitpack)
 ----
 
 ## Donate
